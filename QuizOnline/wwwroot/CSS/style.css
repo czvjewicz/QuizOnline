@@ -150,3 +150,16 @@ body {
     border-radius: 5px;
     font-weight: bold;
 }
+.correct {
+    background-color: #d4edda;
+    border: 2px solid green;
+    padding: 10px;
+    margin-bottom: 10px;
+}
+
+.incorrect {
+    background-color: #f8d7da;
+    border: 2px solid red;
+    padding: 10px;
+    margin-bottom: 10px;
+}

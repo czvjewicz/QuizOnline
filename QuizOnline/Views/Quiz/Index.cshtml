@@ -1,0 +1,32 @@
+﻿@model List<QuizOnlineMVC.Models.Question>
+
+@{
+    ViewData["Title"] = "Quiz Online";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<h1>Quiz Online</h1>
+
+<div id="quiz-container">
+    @for (int i = 0; i < Model.Count; i++)
+    {
+        <div class="question" data-correct="@Model[i].CorrectIndex">
+            <p>@Model[i].Text</p>
+            @for (int j = 0; j < Model[i].Options.Count; j++)
+            {
+                var inputName = $"question{i}";
+                var inputId = $"question{i}_option{j}";
+                <div>
+                    <input type="radio" name="@inputName" id="@inputId" value="@j" />
+                    <label for="@inputId">@Model[i].Options[j]</label>
+                </div>
+            }
+        </div>
+    }
+    <button id="submit-btn">Sprawdź odpowiedzi</button>
+    <div id="result"></div>
+</div>
+
+@section Scripts {
+    <script src="~/JS/quiz.js"></script>
+}

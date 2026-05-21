@@ -1,0 +1,152 @@
+/* Reset podstawowy */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: #f0f4f8;
+    color: #333;
+    padding: 20px;
+}
+
+/* Kontener quizu */
+#quiz-container {
+    max-width: 700px;
+    margin: 30px auto;
+    background: #fff;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+}
+
+/* Ka¿de pytanie */
+.question {
+    border: 1px solid #e0e0e0;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+    transition: background 0.3s ease;
+}
+
+    /* Tytu³ pytania */
+    .question p {
+        font-weight: bold;
+        margin-bottom: 15px;
+        font-size: 18px;
+    }
+
+    /* Opcje radiobutton */
+    .question input[type="radio"] {
+        margin-right: 10px;
+        accent-color: #007BFF; /* nowoczesny kolor przy zaznaczeniu */
+    }
+
+    .question div {
+        margin-bottom: 8px;
+    }
+
+/* Przyciski */
+#submit-btn {
+    background-color: #007BFF;
+    color: #fff;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background 0.3s ease;
+}
+
+    #submit-btn:hover {
+        background-color: #0056b3;
+    }
+
+/* Wynik */
+#result {
+    margin-top: 20px;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+/* Podœwietlenie odpowiedzi */
+.question.correct {
+    background-color: #d4edda; /* zielone */
+}
+
+.question.incorrect {
+    background-color: #f8d7da; /* czerwone */
+}
+
+/* Poprawne odpowiedzi w pytaniach */
+.correct-answer {
+    font-weight: bold;
+    color: green;
+}
+
+.main-container {
+    text-align: center;
+    margin-top: 80px;
+}
+
+    .main-container h1 {
+        font-size: 36px;
+        margin-bottom: 20px;
+    }
+
+    .main-container p {
+        font-size: 20px;
+        margin-bottom: 30px;
+    }
+
+.button-group {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.main-btn {
+    display: inline-block;
+    background-color: #007BFF;
+    color: white;
+    padding: 15px 25px;
+    font-size: 18px;
+    text-decoration: none;
+    border-radius: 10px;
+    transition: background 0.3s ease;
+}
+
+    .main-btn:hover {
+        background-color: #0056b3;
+    }
+
+.navbar {
+    background-color: #007BFF;
+    padding: 10px 20px;
+    text-align: left;
+    border-radius: 0 0 10px 10px;
+    margin-bottom: 20px;
+}
+
+    .navbar .nav-home {
+        color: white;
+        text-decoration: none;
+        font-weight: bold;
+        font-size: 18px;
+    }
+
+        .navbar .nav-home:hover {
+            text-decoration: underline;
+        }
+
+.message {
+    margin-top: 15px;
+    padding: 10px 15px;
+    background-color: #d4edda; /* zielony */
+    color: #155724;
+    border-radius: 5px;
+    font-weight: bold;
+}

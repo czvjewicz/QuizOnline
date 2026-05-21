@@ -1,0 +1,26 @@
+﻿@model QuizOnlineMVC.Models.User
+@{
+    ViewData["Title"] = "Rejestracja";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<h1>Rejestracja</h1>
+
+<form asp-action="Register" method="post">
+    <div>
+        <label>Login:</label>
+        <input asp-for="Username" />
+    </div>
+    <div>
+        <label>Hasło:</label>
+        <input asp-for="Password" type="password" />
+    </div>
+    <button type="submit">Zarejestruj się</button>
+</form>
+
+@if (ViewBag.Message != null)
+{
+    <div class="message">
+        @ViewBag.Message
+    </div>
+}
